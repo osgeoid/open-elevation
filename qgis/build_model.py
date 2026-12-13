@@ -13,7 +13,7 @@ from qgis.core import (QgsApplication, QgsProcessing, QgsProcessingModelAlgorith
                        QgsProcessingModelOutput, QgsProcessingModelParameter, QgsProcessingParameterDistance,
                        QgsProcessingParameterNumber, QgsProcessingParameterRasterDestination,
                        QgsProcessingParameterRasterLayer, QgsProcessingParameterVectorLayer)
-from qgis.PyQt.QtCore import QPointF
+from qgis.PyQt.QtCore import QPointF, QSizeF, Qt
 
 app = QgsApplication([], False)
 app.initQgis()
@@ -35,18 +35,25 @@ model.setHelpContent({
 })
 
 
-def add_input(param, x):
+# Layout in the Model Designer (display only): the steps in one column, each input beside the step that first uses it.
+COLUMN, LEFT, TOP, ROW = 520, 150, 40, 90                                # centre x of steps and inputs, first row, row step
+
+
+def add_input(param, x, y):
     comp = QgsProcessingModelParameter(param.name())
-    comp.setPosition(QPointF(x, 40))
+    comp.setPosition(QPointF(x, y))
+    comp.setSize(QSizeF(230, 40))
+    comp.setLinksCollapsed(Qt.Edge.BottomEdge, True)                      # a tidy box in the Model Designer
     model.addModelParameter(param, comp)
 
 
-add_input(QgsProcessingParameterRasterLayer("dtm", "Ground model (DTM)"), 100)
-add_input(QgsProcessingParameterVectorLayer("river", "River line", [QgsProcessing.TypeVectorLine]), 330)
-add_input(QgsProcessingParameterDistance("spacing", "Distance between points", 250, "dtm", minValue=1), 560)
-add_input(QgsProcessingParameterDistance("radius", "Circle radius", 400, "dtm", minValue=1), 790)
+add_input(QgsProcessingParameterRasterLayer("dtm", "Ground model (DTM)"), LEFT, TOP)
+add_input(QgsProcessingParameterVectorLayer("river", "River line", [QgsProcessing.TypeVectorLine]), COLUMN, TOP)
+add_input(QgsProcessingParameterDistance("spacing", "Distance between points", 250, "dtm", minValue=1), LEFT,
+          TOP + 2 * ROW)
+add_input(QgsProcessingParameterDistance("radius", "Circle radius", 400, "dtm", minValue=1), LEFT, TOP + 4 * ROW)
 add_input(QgsProcessingParameterNumber("power", "Interpolation power", QgsProcessingParameterNumber.Double, 3,
-                                       minValue=1, maxValue=6), 1020)
+                                       minValue=1, maxValue=6), LEFT, TOP + 7 * ROW)
 
 STEPS = []
 
@@ -55,7 +62,10 @@ def step(cid, alg, text, params):
     c = Child(alg)
     c.setChildId(cid)
     c.setDescription(text)
-    c.setPosition(QPointF(330, 150 + 90 * len(STEPS)))
+    c.setPosition(QPointF(COLUMN, TOP + ROW * (len(STEPS) + 1)))
+    c.setSize(QSizeF(330, 50))                                            # wide enough for each name on one line
+    c.setLinksCollapsed(Qt.Edge.TopEdge, True)                            # inputs and outputs folded away, so the
+    c.setLinksCollapsed(Qt.Edge.BottomEdge, True)                         # steps read as one column in the designer
     for name, value in params.items():
         c.addParameterSources(name, value if isinstance(value, list) else [value])
     if STEPS:
@@ -93,8 +103,9 @@ last = step("rem", "native:modelerrastercalc", "7. Ground minus bank height",
 result = QgsProcessingModelOutput("rem", "REM")
 result.setChildId("rem")
 result.setChildOutputName("OUTPUT")
+result.setPosition(QPointF(COLUMN, TOP + ROW * (len(STEPS) + 1)))   # set before it is copied into the step
+result.setSize(QSizeF(230, 40))
 last.setModelOutputs({"rem": result})
-result.setPosition(QPointF(600, 150 + 90 * (len(STEPS) - 1)))
 model.setChildAlgorithm(last)
 model.updateDestinationParameters()
 

@@ -17,10 +17,10 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value="4. Middle height of the ground in each circle"/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="330"/>
-      <Option name="component_pos_y" type="double" value="510"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_height" type="double" value="50"/>
+      <Option name="component_pos_x" type="double" value="520"/>
+      <Option name="component_pos_y" type="double" value="490"/>
+      <Option name="component_width" type="double" value="330"/>
       <Option name="dependencies" type="List">
         <Option type="Map">
           <Option name="child_id" type="QString" value="circles"/>
@@ -29,8 +29,8 @@
       </Option>
       <Option name="id" type="QString" value="banks"/>
       <Option name="outputs"/>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
-      <Option name="parameters_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
+      <Option name="parameters_collapsed" type="bool" value="true"/>
       <Option name="params" type="Map">
         <Option name="COLUMN_PREFIX" type="List">
           <Option type="Map">
@@ -83,10 +83,10 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value="5. Circles back to points"/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="330"/>
-      <Option name="component_pos_y" type="double" value="600"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_height" type="double" value="50"/>
+      <Option name="component_pos_x" type="double" value="520"/>
+      <Option name="component_pos_y" type="double" value="580"/>
+      <Option name="component_width" type="double" value="330"/>
       <Option name="dependencies" type="List">
         <Option type="Map">
           <Option name="child_id" type="QString" value="banks"/>
@@ -95,8 +95,8 @@
       </Option>
       <Option name="id" type="QString" value="centres"/>
       <Option name="outputs"/>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
-      <Option name="parameters_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
+      <Option name="parameters_collapsed" type="bool" value="true"/>
       <Option name="params" type="Map">
         <Option name="ALL_PARTS" type="List">
           <Option type="Map">
@@ -129,10 +129,10 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value="3. A circle around each point"/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="330"/>
-      <Option name="component_pos_y" type="double" value="420"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_height" type="double" value="50"/>
+      <Option name="component_pos_x" type="double" value="520"/>
+      <Option name="component_pos_y" type="double" value="400"/>
+      <Option name="component_width" type="double" value="330"/>
       <Option name="dependencies" type="List">
         <Option type="Map">
           <Option name="child_id" type="QString" value="clean"/>
@@ -141,8 +141,8 @@
       </Option>
       <Option name="id" type="QString" value="circles"/>
       <Option name="outputs"/>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
-      <Option name="parameters_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
+      <Option name="parameters_collapsed" type="bool" value="true"/>
       <Option name="params" type="Map">
         <Option name="DISSOLVE" type="List">
           <Option type="Map">
@@ -187,10 +187,10 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value="   Keep only the distance along the river"/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="330"/>
-      <Option name="component_pos_y" type="double" value="330"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_height" type="double" value="50"/>
+      <Option name="component_pos_x" type="double" value="520"/>
+      <Option name="component_pos_y" type="double" value="310"/>
+      <Option name="component_width" type="double" value="330"/>
       <Option name="dependencies" type="List">
         <Option type="Map">
           <Option name="child_id" type="QString" value="points"/>
@@ -199,8 +199,8 @@
       </Option>
       <Option name="id" type="QString" value="clean"/>
       <Option name="outputs"/>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
-      <Option name="parameters_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
+      <Option name="parameters_collapsed" type="bool" value="true"/>
       <Option name="params" type="Map">
         <Option name="FIELDS" type="List">
           <Option type="Map">
@@ -235,15 +235,15 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value="1. River line in the DTM's coordinate system"/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="330"/>
-      <Option name="component_pos_y" type="double" value="150"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_height" type="double" value="50"/>
+      <Option name="component_pos_x" type="double" value="520"/>
+      <Option name="component_pos_y" type="double" value="130"/>
+      <Option name="component_width" type="double" value="330"/>
       <Option name="dependencies"/>
       <Option name="id" type="QString" value="line"/>
       <Option name="outputs"/>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
-      <Option name="parameters_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
+      <Option name="parameters_collapsed" type="bool" value="true"/>
       <Option name="params" type="Map">
         <Option name="INPUT" type="List">
           <Option type="Map">
@@ -275,10 +275,10 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value="2. Points along the river"/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="330"/>
-      <Option name="component_pos_y" type="double" value="240"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_height" type="double" value="50"/>
+      <Option name="component_pos_x" type="double" value="520"/>
+      <Option name="component_pos_y" type="double" value="220"/>
+      <Option name="component_width" type="double" value="330"/>
       <Option name="dependencies" type="List">
         <Option type="Map">
           <Option name="child_id" type="QString" value="line"/>
@@ -287,8 +287,8 @@
       </Option>
       <Option name="id" type="QString" value="points"/>
       <Option name="outputs"/>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
-      <Option name="parameters_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
+      <Option name="parameters_collapsed" type="bool" value="true"/>
       <Option name="params" type="Map">
         <Option name="DISTANCE" type="List">
           <Option type="Map">
@@ -321,10 +321,10 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value="7. Ground minus bank height"/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="330"/>
-      <Option name="component_pos_y" type="double" value="780"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_height" type="double" value="50"/>
+      <Option name="component_pos_x" type="double" value="520"/>
+      <Option name="component_pos_y" type="double" value="760"/>
+      <Option name="component_width" type="double" value="330"/>
       <Option name="dependencies" type="List">
         <Option type="Map">
           <Option name="child_id" type="QString" value="surface"/>
@@ -347,10 +347,10 @@
             <Option name="parameters_collapsed" type="bool" value="false"/>
           </Option>
           <Option name="component_description" type="QString" value="REM"/>
-          <Option name="component_height" type="double" value="30"/>
-          <Option name="component_pos_x" type="double" value="0"/>
-          <Option name="component_pos_y" type="double" value="0"/>
-          <Option name="component_width" type="double" value="200"/>
+          <Option name="component_height" type="double" value="40"/>
+          <Option name="component_pos_x" type="double" value="520"/>
+          <Option name="component_pos_y" type="double" value="850"/>
+          <Option name="component_width" type="double" value="230"/>
           <Option name="default_value" type="invalid"/>
           <Option name="mandatory" type="bool" value="false"/>
           <Option name="name" type="QString" value="rem"/>
@@ -359,8 +359,8 @@
           <Option name="parameters_collapsed" type="bool" value="false"/>
         </Option>
       </Option>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
-      <Option name="parameters_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
+      <Option name="parameters_collapsed" type="bool" value="true"/>
       <Option name="params" type="Map">
         <Option name="CRS" type="List">
           <Option type="Map">
@@ -409,10 +409,10 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value="6. Spread the bank height over the plain"/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="330"/>
-      <Option name="component_pos_y" type="double" value="690"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_height" type="double" value="50"/>
+      <Option name="component_pos_x" type="double" value="520"/>
+      <Option name="component_pos_y" type="double" value="670"/>
+      <Option name="component_width" type="double" value="330"/>
       <Option name="dependencies" type="List">
         <Option type="Map">
           <Option name="child_id" type="QString" value="centres"/>
@@ -421,8 +421,8 @@
       </Option>
       <Option name="id" type="QString" value="surface"/>
       <Option name="outputs"/>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
-      <Option name="parameters_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
+      <Option name="parameters_collapsed" type="bool" value="true"/>
       <Option name="params" type="Map">
         <Option name="DATA_TYPE" type="List">
           <Option type="Map">
@@ -597,12 +597,12 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value=""/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="100"/>
+      <Option name="component_height" type="double" value="40"/>
+      <Option name="component_pos_x" type="double" value="150"/>
       <Option name="component_pos_y" type="double" value="40"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_width" type="double" value="230"/>
       <Option name="name" type="QString" value="dtm"/>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
       <Option name="parameters_collapsed" type="bool" value="false"/>
     </Option>
     <Option name="power" type="Map">
@@ -618,12 +618,12 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value=""/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="1020"/>
-      <Option name="component_pos_y" type="double" value="40"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_height" type="double" value="40"/>
+      <Option name="component_pos_x" type="double" value="150"/>
+      <Option name="component_pos_y" type="double" value="670"/>
+      <Option name="component_width" type="double" value="230"/>
       <Option name="name" type="QString" value="power"/>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
       <Option name="parameters_collapsed" type="bool" value="false"/>
     </Option>
     <Option name="radius" type="Map">
@@ -639,12 +639,12 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value=""/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="790"/>
-      <Option name="component_pos_y" type="double" value="40"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_height" type="double" value="40"/>
+      <Option name="component_pos_x" type="double" value="150"/>
+      <Option name="component_pos_y" type="double" value="400"/>
+      <Option name="component_width" type="double" value="230"/>
       <Option name="name" type="QString" value="radius"/>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
       <Option name="parameters_collapsed" type="bool" value="false"/>
     </Option>
     <Option name="river" type="Map">
@@ -660,12 +660,12 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value=""/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="330"/>
+      <Option name="component_height" type="double" value="40"/>
+      <Option name="component_pos_x" type="double" value="520"/>
       <Option name="component_pos_y" type="double" value="40"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_width" type="double" value="230"/>
       <Option name="name" type="QString" value="river"/>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
       <Option name="parameters_collapsed" type="bool" value="false"/>
     </Option>
     <Option name="spacing" type="Map">
@@ -681,12 +681,12 @@
         <Option name="parameters_collapsed" type="bool" value="false"/>
       </Option>
       <Option name="component_description" type="QString" value=""/>
-      <Option name="component_height" type="double" value="30"/>
-      <Option name="component_pos_x" type="double" value="560"/>
-      <Option name="component_pos_y" type="double" value="40"/>
-      <Option name="component_width" type="double" value="200"/>
+      <Option name="component_height" type="double" value="40"/>
+      <Option name="component_pos_x" type="double" value="150"/>
+      <Option name="component_pos_y" type="double" value="220"/>
+      <Option name="component_width" type="double" value="230"/>
       <Option name="name" type="QString" value="spacing"/>
-      <Option name="outputs_collapsed" type="bool" value="false"/>
+      <Option name="outputs_collapsed" type="bool" value="true"/>
       <Option name="parameters_collapsed" type="bool" value="false"/>
     </Option>
   </Option>
