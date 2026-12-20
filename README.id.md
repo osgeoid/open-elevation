@@ -1,5 +1,10 @@
 # Data Elevasi Terbuka: Pemetaan Sungai dan Bentuk Lahan
 
+<!-- working-repo -->
+> Ini adalah repositori kerja. Versi terbitnya dirender di <https://osgeo.id/open-elevation/id/> dari sumber di
+> <https://github.com/osgeoid/open-elevation>, tempat issue dan pull request diajukan.
+<!-- /working-repo -->
+
 Tutorial dari [OSGeo Indonesia](https://osgeo.id/) tentang menemukan alur sungai lama di Indonesia dengan data elevasi
 terbuka dan perangkat lunak bebas, sebagian besar di QGIS. Tutorial ini mengikuti **Sungai Taritatu** di Papua
 (138,999 sampai 139,340 BT, 3,500 sampai 3,240 LS, kotak berukuran sekitar 38 kali 29 km) dan **Bengawan Solo** di Jawa
@@ -111,7 +116,7 @@ koreksi: [issues](https://github.com/osgeoid/open-elevation/issues).
 
 ## Lisensi dan sitasi
 
-Kode berlisensi [MIT](LICENSE); teks dan gambar berlisensi [CC BY 4.0](LICENSE-CONTENT.md). Data mengikuti
+Kode berlisensi [Mozilla Public License 2.0](LICENSE); teks dan gambar berlisensi [CC BY 4.0](LICENSE-CONTENT.md). Data mengikuti
 ketentuannya masing-masing, yang tercantum di halaman beranda dan halaman sumber. Untuk mengutip tutorial ini, gunakan
 [CITATION.cff](CITATION.cff) ("Cite this repository" di GitHub).
 
